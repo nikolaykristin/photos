@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Фотоархив и проекты</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: #121212;
+      color: #f0f0f0;
+      max-width: 850px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.5;
+    }
+    header {
+      margin-bottom: 35px;
+      border-bottom: 1px solid #2c2c2c;
+      padding-bottom: 20px;
+    }
+    h1 {
+      margin: 0 0 8px 0;
+      font-size: 28px;
+    }
+    .subtitle {
+      color: #999;
+      margin: 0;
+      font-size: 15px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background-color: #1e1e1e;
+      padding: 24px;
+      border-radius: 12px;
+      text-decoration: none;
+      color: inherit;
+      border: 1px solid #333;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card:hover {
+      border-color: #4da6ff;
+      transform: translateY(-3px);
+    }
+    .card h3 {
+      margin: 0 0 12px 0;
+      color: #4da6ff;
+      font-size: 20px;
+    }
+    .card p {
+      margin: 0 0 16px 0;
+      color: #ccc;
+      font-size: 14px;
+    }
+    .card .link-hint {
+      font-size: 13px;
+      color: #888;
+      font-weight: 500;
+    }
+    footer {
+      margin-top: 50px;
+      padding-top: 20px;
+      border-top: 1px solid #2c2c2c;
+      color: #888;
+      font-size: 14px;
+    }
+    footer a {
+      color: #4da6ff;
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Фотоархив</h1>
+    <p class="subtitle">Подборка альбомов и архивных материалов</p>
+  </header>
+
+  <div class="grid">
+    <!-- Карточка 1 -->
+    <a class="card" href="https://sites.google.com/view/sergey-rostov/%D1%81%D0%B5%D1%80%D0%B3%D0%B5%D0%B9-%D1%80%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D1%84%D0%BE%D1%82%D0%BE" target="_blank" rel="noopener noreferrer">
+      <div>
+        <h3>Сергей Ростов Видяпин, фото</h3>
+        <p>Архив фотоальбомов (1998–2000 гг. и другие снимки) на Google Sites.</p>
+      </div>
+      <span class="link-hint">Открыть сайт с альбомами ↗</span>
+    </a>
+
+    <!-- Карточка 2 -->
+    <a class="card" href="https://bsky.app/profile/internat14.bsky.social" target="_blank" rel="noopener noreferrer">
+      <div>
+        <h3>Класс Ирины Никулиной — Интернат 14 (Усачева 52)</h3>
+        <p>Школа-интернат №14 с углубленным изучением ряда предметов на китайском языке. Класс выпуска Ирины Михайловны Никулиной и иные классы.</p>
+      </div>
+      <span class="link-hint">Перейти в профиль Bluesky ↗</span>
+    </a>
+  </div>
+
+  <footer>
+    Контакт для связи: <a href="mailto:nikk.kr@gmail.com">nikk.kr@gmail.com</a>
+  </footer>
+
+</body>
+</html>
